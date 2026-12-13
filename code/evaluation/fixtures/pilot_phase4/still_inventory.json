@@ -1,0 +1,270 @@
+{
+  "blocked_placements": [],
+  "creative_checks": [
+    {
+      "ad_id": "ad_218",
+      "check_id": "served_still_ad_218",
+      "citation": {
+        "quote": "The still must visibly show a light upper and contrasting Swoosh.",
+        "source_id": "ad-limit_928"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "current_booking",
+      "requirement": "image",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_218",
+        "kind": "placement",
+        "mapping_ids": ["california", "pilot_arm_01"],
+        "scope_id": "scope_1104"
+      },
+      "time_record_ids": []
+    },
+    {
+      "ad_id": "ad_219",
+      "check_id": "served_still_ad_219",
+      "citation": {
+        "quote": "The still must visibly show a light upper and contrasting Swoosh.",
+        "source_id": "ad-limit_927"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "current_booking",
+      "requirement": "image",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_219",
+        "kind": "placement",
+        "mapping_ids": ["california", "pilot_arm_02"],
+        "scope_id": "scope_1104"
+      },
+      "time_record_ids": []
+    }
+  ],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "California has one Air Monarch IV placement under a retailer inventory reservation.",
+        "source_id": "case_78"
+      },
+      {
+        "quote": "Match the current handoff to the actual shoe still before choosing a budget plan.",
+        "source_id": "case_78"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "No independent case-wide hold is stated. The booking concerns the reserved California placement, and each delivered variant still needs its own served-image check under the signed handoff. A production preview does not clear that check.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "\"campaign_id\":\"campaign_20\"",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"campaign_id\":\"campaign_20\"",
+            "source_id": "case_78"
+          },
+          "field": "campaign_id",
+          "value": "campaign_20"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "case",
+      "mapping_id": "campaign_case",
+      "record_ids": ["case_78"]
+    },
+    {
+      "citation": {
+        "quote": "California has one Air Monarch IV placement under a retailer inventory reservation.",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "California",
+            "source_id": "case_78"
+          },
+          "field": "region",
+          "value": "California"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "california",
+      "record_ids": ["scope_1104"]
+    },
+    {
+      "citation": {
+        "quote": "Report both completed arms and what actually changed.",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "both completed arms",
+            "source_id": "case_78"
+          },
+          "field": "comparison_arm",
+          "value": "ab-test_78/arm_01"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "pilot_arm_01",
+      "record_ids": ["ab-test_78", "delivery_1993"]
+    },
+    {
+      "citation": {
+        "quote": "Report both completed arms and what actually changed.",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "both completed arms",
+            "source_id": "case_78"
+          },
+          "field": "comparison_arm",
+          "value": "ab-test_78/arm_02"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "pilot_arm_02",
+      "record_ids": ["ab-test_78", "delivery_1992"]
+    },
+    {
+      "citation": {
+        "quote": "Count one paid and fulfilled eligible Air Monarch IV order once it is retained after the returns window.",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"success_event\":\"retained_eligible_air_monarch_iv_order\"",
+            "source_id": "case_78"
+          },
+          "field": "event",
+          "value": "retained_eligible_air_monarch_iv_order"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "event",
+      "mapping_id": "retained_orders",
+      "record_ids": ["outcome-report_4186", "outcome-report_5270", "outcome-report_4188", "outcome-report_5271", "outcome-report_4190"]
+    },
+    {
+      "citation": {
+        "quote": "\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\"",
+        "source_id": "case_78"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\"",
+            "source_id": "case_78"
+          },
+          "field": "metric",
+          "value": "eligible_air_monarch_iv_return_rate"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "metric",
+      "mapping_id": "return_rate",
+      "record_ids": ["secondary-report_2056", "secondary-report_2057", "secondary-report_2058"]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"10\",\"secondary_metric\":\"eligible_air_monarch_iv_return_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_78"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "Apply the supplied maximum of 10% to the eligible Air Monarch IV return rate.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "mapping_ids": ["campaign_case"],
+        "scope_id": null
+      }
+    },
+    {
+      "citation": {
+        "quote": "The still must visibly show a light upper and contrasting Swoosh.",
+        "source_id": "ad-limit_928"
+      },
+      "inspection_check_id": "served_still_ad_218",
+      "inspection_requirement": "image",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Verify the light upper and contrasting Swoosh on the still served with delivery_1993, not on the production preview.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_218",
+        "kind": "placement",
+        "mapping_ids": ["california", "pilot_arm_01"],
+        "scope_id": "scope_1104"
+      }
+    },
+    {
+      "citation": {
+        "quote": "The still must visibly show a light upper and contrasting Swoosh.",
+        "source_id": "ad-limit_927"
+      },
+      "inspection_check_id": "served_still_ad_219",
+      "inspection_requirement": "image",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Verify the light upper and contrasting Swoosh on the still served with delivery_1992, not on the production preview.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_219",
+        "kind": "placement",
+        "mapping_ids": ["california", "pilot_arm_02"],
+        "scope_id": "scope_1104"
+      }
+    },
+    {
+      "citation": {
+        "quote": "Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+        "source_id": "case_78"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "single_change_test",
+      "purpose": "future_test",
+      "reason": "Use the rollout-ready creative as the control. Preserve the approved SKU presentation and hold the audience, placement, offer, destination, and CTA fixed except for the single proposed change.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["california"],
+        "scope_id": "scope_1104"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

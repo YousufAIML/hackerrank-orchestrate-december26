@@ -29,11 +29,13 @@ Build your agent and evaluator in `code/`. Use the Python starter files or anoth
 - Generate one campaign plan for each request in `dataset/marketing_requests.csv`. Write the generated file to `output.csv` in the repository root.
 - Run your evaluator on the agent traces for the scored requests and include the results in `code.zip`.
 
-After implementing the Python starter, run it with the command below.
+The implemented Python agent uses GPT-6.1 Terra with medium reasoning. Install `code/requirements.txt`, set your private `LLM_API_KEY`, and run:
 
 ```bash
-python3 code/main.py
+python -B code/run_submission.py --requests dataset/marketing_requests.csv --output output.csv --run-dir .runs/final --workers 12
 ```
+
+See [runtime instructions](code/README.md) and [submission reproduction](code/SUBMISSION_README.md). Historical diagnostics are retained under ignored `.runs/` and `.smoke_runs/`; they are excluded from submission archives.
 
 The blank template at [`dataset/output.csv`](./dataset/output.csv) shows the required header. Submit the `output.csv` generated at the repository root.
 

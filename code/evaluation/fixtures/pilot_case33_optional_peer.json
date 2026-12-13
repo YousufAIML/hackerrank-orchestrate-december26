@@ -1,0 +1,160 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision.",
+      "source_id": "case_33"
+    },
+    "max_options": null,
+    "mode": "divisible",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "hyderabad_scope"
+      ],
+      "scope_id": "scope_124"
+    }
+  },
+  "creative_checks": [
+    {
+      "ad_id": "ad_91",
+      "check_id": "peer_first_order_image",
+      "citation": {
+        "quote": "Read the actual peer creative, identify one bundled incentive and explain why the peer performance cannot set a fair benchmark.",
+        "source_id": "case_33"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "future_test",
+      "requirement": "image",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "mapping_ids": [],
+        "scope_id": null
+      },
+      "time_record_ids": []
+    }
+  ],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision.",
+        "source_id": "case_33"
+      },
+      {
+        "quote": "Propose an approved delivery-message test alongside the client-funded booking.",
+        "source_id": "case_33"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The peer review and proposed delivery-message test are separate from the current Hyderabad booking. Neither is stated as a prerequisite for booking.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "hyderabad_scope"
+      ],
+      "scope_id": "scope_124"
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "The Hyderabad Flipkart buyer wants to borrow that angle for the $50 decision.",
+        "source_id": "case_33"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Hyderabad",
+            "source_id": "case_33"
+          },
+          "field": "region",
+          "value": "Hyderabad"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "hyderabad_scope",
+      "record_ids": [
+        "scope_124"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "\"campaign_id\":\"campaign_19\"",
+        "source_id": "case_33"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"campaign_id\":\"campaign_19\"",
+            "source_id": "case_33"
+          },
+          "field": "campaign_id",
+          "value": "campaign_19"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "case",
+      "mapping_id": "campaign_case",
+      "record_ids": [
+        "case_33"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"10\",\"secondary_metric\":\"first_order_delivery_failure_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_33"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "The current booking is subject to a first-order delivery failure rate of no more than 10%.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "mapping_ids": [
+          "campaign_case"
+        ],
+        "scope_id": null
+      }
+    },
+    {
+      "citation": {
+        "quote": "The campaign’s first-order offer applies in serviceable pin codes.",
+        "source_id": "campaign_19"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "delivery_message_claim",
+      "purpose": "future_test",
+      "reason": "Test a PIN-code delivery check before the first-order offer message against the existing offer-first copy. Keep the CTA and image unchanged, and do not promise free delivery: the brief supports serviceability, not a delivery-price claim. Meesho’s supplied copy bundles free delivery with up to 35% off, so its performance would not isolate the delivery message or provide a fair benchmark for this test.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "hyderabad_scope"
+        ],
+        "scope_id": "scope_124"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

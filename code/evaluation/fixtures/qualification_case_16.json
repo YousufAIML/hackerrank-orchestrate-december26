@@ -1,0 +1,75 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "Show the order in which you would place the ad-specific London top-up, the West Midlands buy, and the other London booking.",
+      "source_id": "case_16"
+    },
+    "max_options": null,
+    "mode": "divisible",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [
+        "case_campaign"
+      ],
+      "scope_id": null
+    }
+  },
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "The Red Bull retailer will take part of the London booking for the cheapest qualifying multipack ad and offers additional eligible capacity elsewhere.",
+        "source_id": "case_16"
+      },
+      {
+        "quote": "Reconcile what remains after all three.",
+        "source_id": "case_16"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The three-part reconciliation needs review. The request does not say how much of the London booking the retailer will take, whether that reduces the advertiser’s spend or uses the same booking capacity, or how much additional capacity is available and where. Do not credit a retailer contribution or raise any recorded cap without those terms.",
+    "state": "needs_review",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [
+        "case_campaign"
+      ],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "\"campaign_id\":\"campaign_15\"",
+        "source_id": "case_16"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"campaign_id\":\"campaign_15\"",
+            "source_id": "case_16"
+          },
+          "field": "campaign_id",
+          "value": "campaign_15"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "case",
+      "mapping_id": "case_campaign",
+      "record_ids": [
+        "case_16"
+      ]
+    }
+  ],
+  "restrictions": [],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

@@ -1,0 +1,299 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note.",
+      "source_id": "case_71"
+    },
+    "max_options": null,
+    "mode": "divisible",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": ["california"],
+      "scope_id": "scope_1094"
+    }
+  },
+  "creative_checks": [
+    {
+      "ad_id": "ad_200",
+      "check_id": "arm_01_served_framing",
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+        "source_id": "ad-limit_819"
+      },
+      "condition": "none",
+      "end_ms": 4400,
+      "purpose": "current_booking",
+      "requirement": "visual_frames",
+      "start_ms": 400,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_200",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_01"],
+        "scope_id": "scope_1094"
+      },
+      "time_record_ids": ["video-segment_555", "video-segment_556", "video-segment_557"]
+    },
+    {
+      "ad_id": "ad_200",
+      "check_id": "arm_01_delivered_copy",
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+        "source_id": "ad-limit_819"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "current_booking",
+      "requirement": "copy",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_200",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_01"],
+        "scope_id": "scope_1094"
+      },
+      "time_record_ids": []
+    },
+    {
+      "ad_id": "ad_201",
+      "check_id": "arm_02_served_framing",
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+        "source_id": "ad-limit_820"
+      },
+      "condition": "none",
+      "end_ms": 35800,
+      "purpose": "current_booking",
+      "requirement": "visual_frames",
+      "start_ms": 31700,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_201",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_02"],
+        "scope_id": "scope_1094"
+      },
+      "time_record_ids": ["video-segment_558", "video-segment_559", "video-segment_560"]
+    },
+    {
+      "ad_id": "ad_201",
+      "check_id": "arm_02_delivered_copy",
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+        "source_id": "ad-limit_820"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "current_booking",
+      "requirement": "copy",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_201",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_02"],
+        "scope_id": "scope_1094"
+      },
+      "time_record_ids": []
+    }
+  ],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "JBL has one California open-ear placement. Look at the framing of the actual clips against the latest inventory note.",
+        "source_id": "case_71"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "There is no independent case-wide hold. The signed creative requirements apply to each delivered variant separately; this does not clear either variant before inspection.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "JBL has one California open-ear placement.",
+        "source_id": "case_71"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "California",
+            "source_id": "case_71"
+          },
+          "field": "region",
+          "value": "California"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "california",
+      "record_ids": ["scope_1094"]
+    },
+    {
+      "citation": {
+        "quote": "Report both completed arms and what actually changed.",
+        "source_id": "case_71"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "arm_01",
+            "source_id": "ab-test_71"
+          },
+          "field": "comparison_arm",
+          "value": "ab-test_71/arm_01"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "completed_arm_01",
+      "record_ids": ["ab-test_71", "delivery_1978"]
+    },
+    {
+      "citation": {
+        "quote": "Report both completed arms and what actually changed.",
+        "source_id": "case_71"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "arm_02",
+            "source_id": "ab-test_71"
+          },
+          "field": "comparison_arm",
+          "value": "ab-test_71/arm_02"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "completed_arm_02",
+      "record_ids": ["ab-test_71", "delivery_1979"]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+        "source_id": "ad-limit_819"
+      },
+      "inspection_check_id": "arm_01_served_framing",
+      "inspection_requirement": "visual_frames",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Inspect frames from this delivery's served window for the forward-facing outdoor running shot. The shared asset path does not identify which footage played.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_200",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_01"],
+        "scope_id": "scope_1094"
+      }
+    },
+    {
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+        "source_id": "ad-limit_819"
+      },
+      "inspection_check_id": "arm_01_delivered_copy",
+      "inspection_requirement": "copy",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Verify the training caption and associated CTA on the delivered package for this arm; do not substitute copy from another ad using the same asset.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_200",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_01"],
+        "scope_id": "scope_1094"
+      }
+    },
+    {
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement.",
+        "source_id": "ad-limit_820"
+      },
+      "inspection_check_id": "arm_02_served_framing",
+      "inspection_requirement": "visual_frames",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Inspect frames from this delivery's served window for the forward-facing outdoor running shot. The shared asset path does not identify which footage played.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_201",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_02"],
+        "scope_id": "scope_1094"
+      }
+    },
+    {
+      "citation": {
+        "quote": "The training-story slot needs the forward-facing outdoor running footage with the training caption. A fit-only side profile does not satisfy this placement. The approved package uses the delivered ad and its associated asset, caption, and CTA.",
+        "source_id": "ad-limit_820"
+      },
+      "inspection_check_id": "arm_02_delivered_copy",
+      "inspection_requirement": "copy",
+      "kind": "pending_creative_inspection",
+      "purpose": "current_booking",
+      "reason": "Verify the training caption and associated CTA on the delivered package for this arm; do not substitute copy from another ad using the same asset.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_201",
+        "kind": "placement",
+        "mapping_ids": ["california", "completed_arm_02"],
+        "scope_id": "scope_1094"
+      }
+    },
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"10\",\"secondary_metric\":\"eligible_soundgear_clips_return_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_71"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "The structured guardrail is a return rate of at most 10%; compliance is checked against the reported secondary metric separately from creative inspection.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["california"],
+        "scope_id": "scope_1094"
+      }
+    },
+    {
+      "citation": {
+        "quote": "Propose one follow-up A/B test on the rollout-ready creative. Keep the currently approved cue, audience, placement, offer, destination, and CTA fixed wherever they are not the single proposed change.",
+        "source_id": "case_71"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "single_edit_test_controls",
+      "purpose": "future_test",
+      "reason": "Use the rollout-ready creative as the control. Change one creative element only and hold the listed controls fixed wherever they are not that change.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["california"],
+        "scope_id": "scope_1094"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

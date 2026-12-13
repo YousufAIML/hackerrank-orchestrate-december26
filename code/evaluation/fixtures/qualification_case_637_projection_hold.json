@@ -1,0 +1,138 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+      "source_id": "case_637"
+    },
+    "max_options": null,
+    "mode": "uncertain",
+    "option_limit_ids": [
+      "ad-limit_70"
+    ],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "northeast_scope"
+      ],
+      "scope_id": "scope_328"
+    }
+  },
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+        "source_id": "case_637"
+      },
+      {
+        "quote": "For the booked ad, count one first workflow with verified output after an attributed new installation.",
+        "source_id": "case_637"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "Hold the full-cap booking. The signed Northeast cap is identified, but the request defines the qualifying outcome without authorizing a historical projection or rounding down, so an executable fixed option cannot be recorded. Do not substitute divisible funding.",
+    "state": "needs_review",
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "northeast_scope"
+      ],
+      "scope_id": "scope_328"
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "the Northeast Copilot rollout",
+        "source_id": "case_637"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Northeast",
+            "source_id": "case_637"
+          },
+          "field": "region",
+          "value": "Northeast"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "northeast_scope",
+      "record_ids": [
+        "scope_328"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"6\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_637"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "The verification failure rate must be at or below 6%. The threshold is explicit; placement compliance is checked separately from the reported results.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "northeast_scope"
+        ],
+        "scope_id": "scope_328"
+      }
+    },
+    {
+      "citation": {
+        "quote": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+        "source_id": "case_637"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "test_after_rollout_booking",
+      "purpose": "future_test",
+      "reason": "Consider the copy experiment only after the Northeast rollout is fully booked at the signed cap.",
+      "state": "blocked",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "northeast_scope"
+        ],
+        "scope_id": "scope_328"
+      }
+    },
+    {
+      "citation": {
+        "quote": "Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum.",
+        "source_id": "case_637"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "test_minimum_spend_per_arm",
+      "purpose": "future_test",
+      "reason": "The proposed verification-message test has two arms and a minimum spend of USD 25 per arm. This minimum does not apply to the current rollout booking.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "northeast_scope"
+        ],
+        "scope_id": "scope_328"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

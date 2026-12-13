@@ -1,0 +1,156 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap.",
+      "source_id": "case_636"
+    },
+    "max_options": null,
+    "mode": "divisible",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "northeast_scope"
+      ],
+      "scope_id": "scope_327"
+    }
+  },
+  "creative_checks": [
+    {
+      "ad_id": "ad_139",
+      "check_id": "verification_sentence_test",
+      "citation": {
+        "quote": "Draft a controlled test of the sentence about verification",
+        "source_id": "case_636"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "future_test",
+      "requirement": "copy",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_139",
+        "kind": "placement",
+        "mapping_ids": [
+          "northeast_scope",
+          "verification_copy_ad"
+        ],
+        "scope_id": "scope_327"
+      },
+      "time_record_ids": []
+    }
+  ],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "First book the current Copilot ad with mature results up to the Northeast rollout cap.",
+        "source_id": "case_636"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The Northeast rollout is the current booking. The controlled copy test is a follow-up, not a prerequisite for that booking.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "the Northeast rollout cap",
+        "source_id": "case_636"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Northeast",
+            "source_id": "case_636"
+          },
+          "field": "region",
+          "value": "Northeast"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "northeast_scope",
+      "record_ids": [
+        "scope_327"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "the sentence about verification",
+        "source_id": "case_636"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "the sentence about verification",
+            "source_id": "case_636"
+          },
+          "field": "ad_copy",
+          "value": "Try the release-notes workflow in the GitHub Copilot app. Run the assigned steps and check the result in your practice organization."
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "verification_copy_ad",
+      "record_ids": [
+        "ad_139"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"6\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_636"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "The workflow verification failure rate must be at or below 6%.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "mapping_ids": [],
+        "scope_id": null
+      }
+    },
+    {
+      "citation": {
+        "quote": "The release-notes team can reserve an experiment at $25 of media for each arm.",
+        "source_id": "case_636"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "experiment_media_minimum",
+      "purpose": "future_test",
+      "reason": "The experiment requires USD 25 in media per arm.",
+      "state": "clear",
+      "target": {
+        "ad_id": "ad_139",
+        "kind": "placement",
+        "mapping_ids": [
+          "northeast_scope",
+          "verification_copy_ad"
+        ],
+        "scope_id": "scope_327"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

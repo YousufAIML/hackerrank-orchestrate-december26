@@ -30,6 +30,8 @@ Compress-Archive -Path .\* -DestinationPath ..\code.zip -Force
 
 Use a fresh archive each time. Before uploading, inspect the file list and extract the ZIP to a clean directory. Check that the README, entry point, and dependency files are present and that the documented run command can regenerate the CSV when given the kickoff inputs.
 
+After creating each submission ZIP, run `python -B code/evaluation/check_submission_archives.py` from the repository root. It rejects `.env` files in `code.zip`, `chat_transcript.zip`, `agent-trace.zip`, or a ZIP nested inside them. The local `.env` must stay out of every staging directory and archive.
+
 ## Output CSV
 
 Run your solution through its API using the supplied release inputs and submit the `output.csv` it generates. The submitted file must reflect the run's actual results. Participants and coding agents must not edit it by hand, patch individual rows, fill missing results, or post-process the file to force a match. If a check fails, fix the solution or its CSV writer and rerun it.

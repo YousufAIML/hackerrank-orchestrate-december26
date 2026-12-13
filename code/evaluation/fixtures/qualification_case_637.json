@@ -1,0 +1,136 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+      "source_id": "case_637"
+    },
+    "max_options": null,
+    "mode": "indivisible",
+    "option_limit_ids": [
+      "ad-limit_70"
+    ],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "map_northeast"
+      ],
+      "scope_id": "scope_328"
+    }
+  },
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [
+    {
+      "citation": {
+        "quote": "Signed Northeast rollout clearance for the workflow-led ad.",
+        "source_id": "ad-limit_70"
+      },
+      "option_id": "ad-limit_70",
+      "placement": {
+        "ad_id": "ad_139",
+        "mapping_ids": [],
+        "scope_id": "scope_328"
+      },
+      "price_usd": "120.0",
+      "projection": {
+        "citation": {
+          "quote": "Compare the mature workflow results",
+          "source_id": "case_637"
+        },
+        "delivery_id": "delivery_812",
+        "kind": "historical_floor"
+      }
+    }
+  ],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Finance wants the Northeast Copilot rollout fully booked up to the signed cap before it considers a copy experiment.",
+        "source_id": "case_637"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The Northeast booking is governed by the signed cap and the verification guardrail. The copy experiment is a follow-up, not a prerequisite for the current booking.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "map_northeast"
+      ],
+      "scope_id": "scope_328"
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "Northeast Copilot rollout",
+        "source_id": "case_637"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Northeast",
+            "source_id": "case_637"
+          },
+          "field": "region",
+          "value": "Northeast"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "map_northeast",
+      "record_ids": [
+        "scope_328"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"6\",\"secondary_metric\":\"workflow_verification_failure_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_637"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "Apply the stated maximum verification failure rate of 6% to the Northeast booking.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "map_northeast"
+        ],
+        "scope_id": "scope_328"
+      }
+    },
+    {
+      "citation": {
+        "quote": "Then sketch the two-arm verification-message test, find what each arm could afford with the current balance, and calculate the shortfall against the $25-per-arm minimum.",
+        "source_id": "case_637"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "test_funding_minimum",
+      "purpose": "future_test",
+      "reason": "The follow-up verification-message test has two arms and requires at least USD 25 per arm. Assess affordability using the balance after the signed booking.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": [
+          "map_northeast"
+        ],
+        "scope_id": "scope_328"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

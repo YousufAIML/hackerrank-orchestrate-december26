@@ -1,0 +1,150 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "Seattle has already assigned the Starbucks spend.",
+      "source_id": "case_34"
+    },
+    "max_options": null,
+    "mode": "divisible",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "mapping_ids": [
+        "seattle_scope"
+      ],
+      "scope_id": "scope_125"
+    }
+  },
+  "creative_checks": [
+    {
+      "ad_id": "ad_13",
+      "check_id": "future_opening_edit",
+      "citation": {
+        "quote": "Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector. Recommend a single opening edit for a future test, give its timestamp, and state how you would evaluate the result once fulfilled orders and uninstalls settle.",
+        "source_id": "case_34"
+      },
+      "condition": "none",
+      "end_ms": null,
+      "purpose": "future_test",
+      "requirement": "visual_frames",
+      "start_ms": null,
+      "strict_time": false,
+      "target": {
+        "ad_id": "ad_13",
+        "kind": "placement",
+        "mapping_ids": [
+          "seattle_scope",
+          "current_starbucks_video"
+        ],
+        "scope_id": "scope_125"
+      },
+      "time_record_ids": []
+    }
+  ],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Seattle has already assigned the Starbucks spend.",
+        "source_id": "case_34"
+      },
+      {
+        "quote": "Recommend a single opening edit for a future test",
+        "source_id": "case_34"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "Seattle's spend is already assigned. The requested comparison and opening edit are for a future test, not a condition on the current booking.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "Seattle has already assigned the Starbucks spend.",
+        "source_id": "case_34"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Seattle",
+            "source_id": "case_34"
+          },
+          "field": "region",
+          "value": "Seattle"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "seattle_scope",
+      "record_ids": [
+        "scope_125"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "Starbucks spend. Compare CTA clicks per 100 playbacks at the start of the current opening and the later pickup-time selector.",
+        "source_id": "case_34"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Starbucks",
+            "source_id": "case_34"
+          },
+          "field": "brand",
+          "value": "Starbucks"
+        },
+        {
+          "citation": {
+            "quote": "playbacks at the start of the current opening and the later pickup-time selector",
+            "source_id": "case_34"
+          },
+          "field": "media_type",
+          "value": "video"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "current_starbucks_video",
+      "record_ids": [
+        "ad_13"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"10\",\"secondary_metric\":\"seven_day_uninstall_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_34"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "future_test",
+      "reason": "The seven-day uninstall rate must be at most 10%. Compliance for the edited creative cannot be determined until the future test's uninstall window settles.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": "ad_13",
+        "kind": "placement",
+        "mapping_ids": [
+          "seattle_scope",
+          "current_starbucks_video"
+        ],
+        "scope_id": "scope_125"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

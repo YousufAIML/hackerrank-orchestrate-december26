@@ -1,0 +1,130 @@
+{
+  "blocked_placements": [],
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+        "source_id": "case_43"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The nine-confirmed-outcome minimum applies only to unproven options, but the request does not define or designate which options are unproven. Its applicability needs review; this is not a hold on all placements.",
+    "state": "needs_review",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [
+    {
+      "citation": {
+        "quote": "Require at least 9 confirmed outcomes before funding an unproven option. Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+        "source_id": "case_43"
+      },
+      "condition": "unproven_option",
+      "count_grain": "placement",
+      "event": "retained_eligible_fold8_switcher_order",
+      "minimum": 9,
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "scope_id": null
+      },
+      "unproven_interpretation": {
+        "citation": {
+          "quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+          "source_id": "case_43"
+        },
+        "count_cutoff": null,
+        "kind": "unresolved",
+        "record_ids": []
+      }
+    }
+  ],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "campaign_09",
+        "source_id": "case_43"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "campaign_09",
+            "source_id": "case_43"
+          },
+          "field": "campaign_id",
+          "value": "campaign_09"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "case",
+      "mapping_id": "booking_case",
+      "record_ids": ["case_43"]
+    },
+    {
+      "citation": {
+        "quote": "Count one paid and fulfilled Fold8 switcher order per eligible household if the order is kept through the return window.",
+        "source_id": "case_43"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "retained_eligible_fold8_switcher_order",
+            "source_id": "case_43"
+          },
+          "field": "event",
+          "value": "retained_eligible_fold8_switcher_order"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "event",
+      "mapping_id": "retained_switcher_order",
+      "record_ids": ["outcome-report_1642", "outcome-report_1643", "outcome-report_1641"]
+    },
+    {
+      "citation": {
+        "quote": "eligible_fold8_return_rate",
+        "source_id": "case_43"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "eligible_fold8_return_rate",
+            "source_id": "case_43"
+          },
+          "field": "metric",
+          "value": "eligible_fold8_return_rate"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "metric",
+      "mapping_id": "fold8_return_rate",
+      "record_ids": ["secondary-report_889", "secondary-report_890"]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "Require at least 9 confirmed outcomes before funding an unproven option.",
+        "source_id": "case_43"
+      },
+      "kind": "unproven_option_minimum",
+      "purpose": "current_booking",
+      "reason": "The threshold is explicit, but the request does not establish which placements, if any, are subject to it.",
+      "state": "uncertain",
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "scope_id": null
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

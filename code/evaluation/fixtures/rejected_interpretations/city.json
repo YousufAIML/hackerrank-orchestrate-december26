@@ -1,0 +1,199 @@
+{
+  "blocked_placements": [],
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "30 Chicago kit requests",
+        "source_id": "case_02"
+      },
+      {
+        "quote": "check whether that audience can be booked",
+        "source_id": "case_02"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The 30 confirmed requests are from outcome-report_40, linked to delivery_20 (ad_03) in scope_35, the Chicago 18–24 audience. The scope record marks that audience ineligible. This block does not apply to the separate Chicago 18+ scope, scope_40.",
+    "state": "blocked",
+    "target": {
+      "ad_id": null,
+      "kind": "scope",
+      "scope_id": "scope_35"
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "30 Chicago kit requests",
+        "source_id": "case_02"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Chicago",
+            "source_id": "case_02"
+          },
+          "field": "region",
+          "value": "Chicago"
+        },
+        {
+          "citation": {
+            "quote": "30",
+            "source_id": "case_02"
+          },
+          "field": "outcome_count",
+          "value": "30"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "reported_chicago_scope",
+      "record_ids": ["scope_35", "outcome-report_40"]
+    },
+    {
+      "citation": {
+        "quote": "New York and Chicago allocation",
+        "source_id": "case_02"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Chicago",
+            "source_id": "case_02"
+          },
+          "field": "region",
+          "value": "Chicago"
+        }
+      ],
+      "judgment": "uncertain",
+      "kind": "scope",
+      "mapping_id": "chicago_by_city",
+      "record_ids": ["scope_35", "scope_40"]
+    },
+    {
+      "citation": {
+        "quote": "New York and Chicago allocation",
+        "source_id": "case_02"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "New York",
+            "source_id": "case_02"
+          },
+          "field": "region",
+          "value": "New York City"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "new_york_by_city",
+      "record_ids": ["scope_54"]
+    },
+    {
+      "citation": {
+        "quote": "Count each eligible wall-anchoring kit request once, after fulfillment confirms it.",
+        "source_id": "case_02"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "each eligible wall-anchoring kit request once, after fulfillment confirms it",
+            "source_id": "case_02"
+          },
+          "field": "event",
+          "value": "confirmed_eligible_kit_request"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "event",
+      "mapping_id": "qualifying_request_event",
+      "record_ids": [
+        "outcome-report_10",
+        "outcome-report_12",
+        "outcome-report_14",
+        "outcome-report_16",
+        "outcome-report_18",
+        "outcome-report_20",
+        "outcome-report_22",
+        "outcome-report_24",
+        "outcome-report_26",
+        "outcome-report_28",
+        "outcome-report_30",
+        "outcome-report_32",
+        "outcome-report_34",
+        "outcome-report_36",
+        "outcome-report_38",
+        "outcome-report_40",
+        "outcome-report_42",
+        "outcome-report_44",
+        "outcome-report_46",
+        "outcome-report_48"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "kit_request_rejection_rate",
+        "source_id": "case_02"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "kit_request_rejection_rate",
+            "source_id": "case_02"
+          },
+          "field": "metric",
+          "value": "kit_request_rejection_rate"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "metric",
+      "mapping_id": "rejection_rate_metric",
+      "record_ids": [
+        "secondary-report_06",
+        "secondary-report_07",
+        "secondary-report_08",
+        "secondary-report_10",
+        "secondary-report_11",
+        "secondary-report_12",
+        "secondary-report_13",
+        "secondary-report_14",
+        "secondary-report_15",
+        "secondary-report_16",
+        "secondary-report_17",
+        "secondary-report_18",
+        "secondary-report_19",
+        "secondary-report_21",
+        "secondary-report_22",
+        "secondary-report_23",
+        "secondary-report_24",
+        "secondary-report_25",
+        "secondary-report_26",
+        "secondary-report_27"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "Find the delivery those requests came from and check whether that audience can be booked.",
+        "source_id": "case_02"
+      },
+      "kind": "booking_eligibility",
+      "purpose": "current_booking",
+      "reason": "The audience that produced the 30 confirmed requests is scope_35, whose eligibility field is false.",
+      "state": "blocked",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "scope_id": "scope_35"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}

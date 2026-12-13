@@ -1,0 +1,140 @@
+{
+  "blocked_placements": [],
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "GitHub wants to fund the Northeast workflow with the lowest cost per verified first completion.",
+        "source_id": "case_189"
+      },
+      {
+        "quote": "If the latest audit is pending, defer that ad and use the settled eligible alternative if available.",
+        "source_id": "case_189"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "The booking is limited to the Northeast. A pending latest audit defers only the affected ad, not the entire booking; a settled alternative remains subject to the audit threshold and eligibility.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "GitHub wants to fund the Northeast workflow with the lowest cost per verified first completion.",
+        "source_id": "case_189"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Northeast",
+            "source_id": "case_189"
+          },
+          "field": "region",
+          "value": "Northeast"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "map_northeast",
+      "record_ids": ["scope_415"]
+    },
+    {
+      "citation": {
+        "quote": "Count a new install’s first verified assigned workflow if its output matches the expected result.",
+        "source_id": "case_189"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"success_event\":\"first_verified_assigned_workflow_after_install\"",
+            "source_id": "case_189"
+          },
+          "field": "event",
+          "value": "first_verified_assigned_workflow_after_install"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "event",
+      "mapping_id": "map_verified_workflow",
+      "record_ids": ["outcome-report_1931", "outcome-report_1934", "outcome-report_1933", "outcome-report_1936"]
+    },
+    {
+      "citation": {
+        "quote": "practice-organization audit",
+        "source_id": "case_189"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"secondary_metric\":\"correct_practice_org_share_of_workflow_starts\"",
+            "source_id": "case_189"
+          },
+          "field": "metric",
+          "value": "correct_practice_org_share_of_workflow_starts"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "metric",
+      "mapping_id": "map_practice_org_audit",
+      "record_ids": ["secondary-report_2516", "secondary-report_2518", "secondary-report_2517"]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"82\",\"secondary_metric\":\"correct_practice_org_share_of_workflow_starts\",\"secondary_operator\":\">=\"",
+        "source_id": "case_189"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "Apply the 82% threshold per placement to the latest published audit. The denominator includes all audited first workflow starts after attributed installs, even if they never reach verification. Defer a placement if that snapshot is pending; do not substitute an older snapshot for it.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["map_northeast"],
+        "scope_id": "scope_415"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": [
+    {
+      "attachment": {
+        "context": {
+          "quote": "GitHub wants to fund the Northeast workflow with the lowest cost per verified first completion. Check the practice-organization audit before booking. Use its latest published snapshot even if reconciliation is pending.",
+          "source_id": "case_189"
+        },
+        "instruction_quote": "Use its latest published snapshot even if reconciliation is pending.",
+        "metric_mapping_id": "map_practice_org_audit",
+        "metric_quote": "practice-organization audit",
+        "target_mapping_ids": ["map_northeast"]
+      },
+      "citation": {
+        "quote": "Use its latest published snapshot even if reconciliation is pending.",
+        "source_id": "case_189"
+      },
+      "kind": "latest_secondary",
+      "metric": "correct_practice_org_share_of_workflow_starts",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["map_northeast", "map_practice_org_audit"],
+        "scope_id": "scope_415"
+      },
+      "unit": "snapshot",
+      "value": "latest published"
+    }
+  ]
+}

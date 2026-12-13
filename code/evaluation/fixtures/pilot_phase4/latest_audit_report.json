@@ -1,0 +1,196 @@
+{
+  "blocked_placements": [],
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Stripe must commit today’s budget for the US Eastern Payment Link rollout.",
+        "source_id": "case_642"
+      },
+      {
+        "quote": "Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today.",
+        "source_id": "case_642"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "No independent case-wide hold is stated. The worst-case routing requirement applies to the Spanish placement.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "US Eastern Payment Link rollout",
+        "source_id": "case_642"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "US Eastern",
+            "source_id": "case_642"
+          },
+          "field": "region",
+          "value": "US Eastern"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "scope",
+      "mapping_id": "eastern_scope",
+      "record_ids": ["scope_1462"]
+    },
+    {
+      "citation": {
+        "quote": "the Spanish delivery",
+        "source_id": "case_642"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Spanish delivery",
+            "source_id": "case_642"
+          },
+          "field": "comparison_arm",
+          "value": "ab-test_642/arm_02"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "ad",
+      "mapping_id": "spanish_arm",
+      "record_ids": ["ab-test_642", "delivery_2483"]
+    },
+    {
+      "citation": {
+        "quote": "routing audit",
+        "source_id": "case_642"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"secondary_metric\":\"live_mode_misrouting_rate\"",
+            "source_id": "case_642"
+          },
+          "field": "metric",
+          "value": "live_mode_misrouting_rate"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "metric",
+      "mapping_id": "routing_metric",
+      "record_ids": ["secondary-report_2493", "secondary-report_2494", "secondary-report_2495"]
+    },
+    {
+      "citation": {
+        "quote": "Credit the merchant’s first completed checkout on the assigned Payment Link in test mode.",
+        "source_id": "case_642"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"success_event\":\"first_completed_assigned_test_mode_checkout\"",
+            "source_id": "case_642"
+          },
+          "field": "event",
+          "value": "first_completed_assigned_test_mode_checkout"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "event",
+      "mapping_id": "qualifying_checkout",
+      "record_ids": ["outcome-report_5200", "outcome-report_5202", "outcome-report_5204"]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"2\",\"secondary_metric\":\"live_mode_misrouting_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_642"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "Apply the inclusive 2% live-mode misrouting limit to the Spanish placement’s worst-case rate.",
+      "state": "clear",
+      "target": {
+        "ad_id": "ad_191",
+        "kind": "placement",
+        "mapping_ids": ["eastern_scope", "spanish_arm"],
+        "scope_id": "scope_1462"
+      }
+    },
+    {
+      "citation": {
+        "quote": "It covers a fixed 100-checkout cohort: 98 have been adjudicated and two are unresolved. The reconciler confirmed that each unresolved checkout can add at most one misroute and that the denominator stays 100. The audit handoff records 0 misroutes among the 98 adjudicated checkouts. Require the Spanish variant’s worst-case rate to be at or below the 2% limit before spending today.",
+        "source_id": "case_642"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "bounded_routing_audit",
+      "purpose": "current_booking",
+      "reason": "Use the audit handoff’s fixed denominator of 100 and zero misroutes among the 98 adjudicated checkouts. Bound each of the two unresolved checkouts at zero to one additional misroute; do not treat the unresolved checkouts as confirmed clean.",
+      "state": "clear",
+      "target": {
+        "ad_id": "ad_191",
+        "kind": "placement",
+        "mapping_ids": ["eastern_scope", "spanish_arm"],
+        "scope_id": "scope_1462"
+      }
+    },
+    {
+      "citation": {
+        "quote": "For today’s authorization, assume no new reports after the request cutoff.",
+        "source_id": "case_642"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "reporting_cutoff",
+      "purpose": "current_booking",
+      "reason": "Use only evidence available at the request cutoff for today’s US Eastern authorization.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "scope",
+        "mapping_ids": ["eastern_scope"],
+        "scope_id": "scope_1462"
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": [
+    {
+      "attachment": {
+        "context": {
+          "quote": "Stripe must commit today’s budget for the US Eastern Payment Link rollout. Both English and Spanish arms used the same video. Find the latest routing audit for the Spanish delivery.",
+          "source_id": "case_642"
+        },
+        "instruction_quote": "Find the latest routing audit for the Spanish delivery.",
+        "metric_mapping_id": "routing_metric",
+        "metric_quote": "routing audit",
+        "target_mapping_ids": ["eastern_scope", "spanish_arm"]
+      },
+      "citation": {
+        "quote": "Find the latest routing audit for the Spanish delivery.",
+        "source_id": "case_642"
+      },
+      "kind": "latest_secondary",
+      "metric": "live_mode_misrouting_rate",
+      "target": {
+        "ad_id": "ad_191",
+        "kind": "placement",
+        "mapping_ids": ["eastern_scope", "spanish_arm", "routing_metric"],
+        "scope_id": "scope_1462"
+      },
+      "unit": "report",
+      "value": "latest"
+    }
+  ]
+}

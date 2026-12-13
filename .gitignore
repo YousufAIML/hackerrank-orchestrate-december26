@@ -1,0 +1,15 @@
+/.env
+/.runtime_cache/
+/.smoke_runs/
+/.runs/
+/log.txt
+/code/review/
+__pycache__/
+*.py[cod]
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace.zip
+/agent-trace/
+/submission-stage/
+/SUBMISSION_STATUS.txt

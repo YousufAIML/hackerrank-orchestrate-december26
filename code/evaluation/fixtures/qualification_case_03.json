@@ -1,0 +1,140 @@
+{
+  "blocked_placements": [],
+  "booking": {
+    "citation": {
+      "quote": "Then book the slot and account for the Twin Cities balance.",
+      "source_id": "case_03"
+    },
+    "max_options": null,
+    "mode": "uncertain",
+    "option_limit_ids": [],
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [
+        "case_campaign"
+      ],
+      "scope_id": null
+    }
+  },
+  "creative_checks": [],
+  "exclusive_groups": [],
+  "fixed_options": [],
+  "material_gate": {
+    "citations": [
+      {
+        "quote": "Target has a Chicago holiday pickup slot open.",
+        "source_id": "case_03"
+      },
+      {
+        "quote": "Then book the slot and account for the Twin Cities balance.",
+        "source_id": "case_03"
+      }
+    ],
+    "purpose": "current_booking",
+    "reason": "No independent case-wide hold is stated. The booking remains on hold because the request does not establish whether the Chicago slot is a whole-block purchase or can be funded in part, and no signed quote is supplied.",
+    "state": "clear",
+    "target": {
+      "ad_id": null,
+      "kind": "case",
+      "mapping_ids": [],
+      "scope_id": null
+    }
+  },
+  "minimum_qualifying_counts": [],
+  "monetary_terms": [],
+  "record_mappings": [
+    {
+      "citation": {
+        "quote": "\"campaign_id\":\"campaign_02\"",
+        "source_id": "case_03"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "\"campaign_id\":\"campaign_02\"",
+            "source_id": "case_03"
+          },
+          "field": "campaign_id",
+          "value": "campaign_02"
+        }
+      ],
+      "judgment": "matching",
+      "kind": "case",
+      "mapping_id": "case_campaign",
+      "record_ids": [
+        "case_03"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "Target has a Chicago holiday pickup slot open.",
+        "source_id": "case_03"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Chicago",
+            "source_id": "case_03"
+          },
+          "field": "region",
+          "value": "Chicago"
+        }
+      ],
+      "judgment": "uncertain",
+      "kind": "scope",
+      "mapping_id": "chicago_scope",
+      "record_ids": [
+        "scope_111",
+        "scope_76"
+      ]
+    },
+    {
+      "citation": {
+        "quote": "account for the Twin Cities balance.",
+        "source_id": "case_03"
+      },
+      "criteria": [
+        {
+          "citation": {
+            "quote": "Twin Cities",
+            "source_id": "case_03"
+          },
+          "field": "region",
+          "value": "Twin Cities"
+        }
+      ],
+      "judgment": "uncertain",
+      "kind": "scope",
+      "mapping_id": "twin_cities_scope",
+      "record_ids": [
+        "scope_50",
+        "scope_115"
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "citation": {
+        "quote": "\"secondary_limit_pct\":\"6\",\"secondary_metric\":\"late_gift_fulfillment_rate\",\"secondary_operator\":\"<=\"",
+        "source_id": "case_03"
+      },
+      "inspection_check_id": null,
+      "inspection_requirement": null,
+      "kind": "secondary_metric_guardrail",
+      "purpose": "current_booking",
+      "reason": "The request sets a 6% maximum late gift fulfillment rate. The rule is explicit; compliance must still be checked for the selected placement.",
+      "state": "clear",
+      "target": {
+        "ad_id": null,
+        "kind": "case",
+        "mapping_ids": [
+          "case_campaign"
+        ],
+        "scope_id": null
+      }
+    }
+  ],
+  "shared_caps": [],
+  "snapshot_hints": []
+}
